@@ -1,0 +1,9 @@
+{
+  "method": "fine_tune",
+  "training_sources_percent": 100,
+  "epoch": 20,
+  "decision_threshold": 0.43,
+  "validation_f1_at_0_5": 0.8780487804878049,
+  "validation_f1_at_selected_threshold": 0.8932584269662921,
+  "seed": 42
+}
